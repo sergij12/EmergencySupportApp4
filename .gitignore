@@ -1,0 +1,14 @@
+# Build output
+.gradle/
+.kotlin/
+build/
+app/release/
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+
+# Local config with API keys
+local.properties
